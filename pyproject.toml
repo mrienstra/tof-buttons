@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dog-talk"
+version = "0.1.0"
+description = "Touchless dog communication board"
+requires-python = ">=3.11"
+dependencies = [
+    "pygame>=2.5",
+]
+
+[project.optional-dependencies]
+hardware = [
+    "adafruit-circuitpython-vl6180x",
+    "adafruit-blinka",
+]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+dog-talk = "dog_talk.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dog_talk"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

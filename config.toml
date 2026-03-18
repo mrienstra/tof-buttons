@@ -1,0 +1,20 @@
+poll_hz = 50.0
+filter_type = "ema"
+ema_alpha = 0.3
+cooldown_seconds = 1.5
+sensor_backend = "simulator"
+
+[[buttons]]
+sensor_id = "A"
+hover_sound = "sounds/a_hover.wav"
+boop_sound = "sounds/a_boop.wav"
+
+[[buttons]]
+sensor_id = "B"
+hover_sound = "sounds/b_hover.wav"
+boop_sound = "sounds/b_boop.wav"
+
+[[buttons]]
+sensor_id = "C"
+hover_sound = "sounds/c_hover.wav"
+boop_sound = "sounds/c_boop.wav"
